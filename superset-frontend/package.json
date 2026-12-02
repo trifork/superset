@@ -371,7 +371,7 @@
     "esbuild": "^0.28.1",
     "fast-uri": "^3.1.9",
     "fast-xml-parser": "^5.8.0",
-    "http-proxy-middleware": "^2.0.10",
+    "http-proxy-middleware": "^2.0.12",
     "js-yaml-loader": {
       "js-yaml": "^3.15.1"
     },
