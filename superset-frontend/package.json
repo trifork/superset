@@ -254,7 +254,7 @@
     "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
     "@storybook/addon-docs": "10.6.2",
     "@storybook/addon-links": "10.6.2",
-    "@storybook/react-webpack5": "10.6.2",
+    "@storybook/react-webpack5": "11.0.0",
     "@svgr/webpack": "^8.1.0",
     "@swc/core": "^1.16.18",
     "@swc/plugin-emotion": "^19.0.0",
